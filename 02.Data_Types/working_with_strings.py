@@ -70,7 +70,7 @@
 # "in" checks if a piece of text exists anywhere in the string
 #print('@' in phone1)  # False
 #validation
-name= 'mohamed '
-print(name.strip().isalpha())
-phone='011144'
-print(phone.isnumeric())
+#name= 'mohamed '
+#print(name.strip().isalpha())
+#phone='011144'
+#print(phone.isnumeric())
